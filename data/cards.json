@@ -1,0 +1,39 @@
+[
+
+  {
+
+    "id": "1",
+
+    "title": "React Native",
+
+    "description": "Apprends à créer des apps mobiles cross-platform.",
+
+    "image": "https://reactnative.dev/img/tiny_logo.png"
+
+  },
+
+  {
+
+    "id": "2",
+
+    "title": "Expo",
+
+    "description": "Démarre vite sans Android Studio ni Xcode.",
+
+    "image": "https://avatars.githubusercontent.com/u/12504344?s=200&v=4"
+
+  },
+
+  {
+
+    "id": "3",
+
+    "title": "Angular",
+
+    "description": "Framework for SPA.",
+
+    "image": "https://angular.dev/assets/images/press-kit/angular_wordmark_gradient.png"
+
+  }
+
+]
